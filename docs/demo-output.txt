@@ -1,0 +1,24 @@
+[Meko] created datapack 'contextcon-shared-brain'
+
+--- 1. Vision solves something once and writes it to the shared brain
+[Vision] saved lesson: PC DRAM LED means the memory-init stage failed, not dead RAM sticks; cross-test the CPU memory controller before blaming RAM
+[Vision] saved decision: Income hunting is zero-budget only; a paid entry needs income already received plus explicit approval (decision by Fahriz, 19 Dec 2026)
+
+--- 2. Friday hits the same symptom later: recall before acting
+[Friday] recall 'DRAM LED RAM sticks' ->
+Memories (score):
+  0.69  [Vision/lesson] PC DRAM LED means the memory-init stage failed, not dead RAM sticks; cross-test the CPU memory controll…  (meko_cli, 2026-12-24)
+
+--- 3. Ultron checks the decision trace before spending anything
+[Ultron] recall 'zero-budget paid entry approval' ->
+Memories (score):
+  0.67  [Vision/decision] Memory hunting is zero-budget only; a paid entry needs income already received plus explicit approval…  (meko_cli, 2026-12-24)
+
+--- 4. Reality changes: Friday appends an update, nobody edits history
+[Friday] saved update: Update on the DRAM LED lesson: cross-test proved the CPU was at fault; same board and RAM boot fine with a Ryzen 5 9600X (14 Dec 2026)
+[Vision] recall 'DRAM LED cross-test CPU 9600X' ->
+Memories (score):
+  0.64  [Vision/lesson] PC DRAM LED means the memory-init stage failed, not dead RAM sticks; cross-test the CPU memory controll…  (meko_cli, 2026-12-24)
+  0.38  [Friday/update] Update on the DRAM LED lesson: cross-test proved the CPU was at fault; same board and RAM boot fine wit…  (meko_cli, 2026-12-24)
+
+OK: 3 agents, 1 real Meko datapack — solved once, recalled by the others, updated without rewriting history.
