@@ -1,0 +1,21 @@
+Shared Brain — Meko Cloud datapack verification
+25 Dec 2026 (WIB), after cloud provisioning recovered (yugabyte/meko#590)
+
+Datapack: contextcon-shared-brain
+Datapack ID: c667ca6b-738d-4100-9151-4dd3b10d5856
+Owner: Fahriz Jaelani (grant: owner), created via REST 2026-12-24T17:27:19Z
+Endpoint: https://mcp.mekodata.ai/mcp (memory_add / memory_search)
+
+memory_add [Vision/lesson] DRAM LED lesson
+  -> id c7eb8b47-a688-4d54-9d32-d543be3eb89f, event ADD
+memory_add [Vision/decision] zero-budget rule
+  -> id 6d22231a-1f59-4e83-970f-8aaf6495c79b, event ADD
+
+memory_search (agent friday) "DRAM LED RAM sticks motherboard boot failure"
+  -> Vision lesson, score 0.6677248472237032
+memory_search (agent ultron) "zero-budget paid entry approval spending rule"
+  -> Vision decision, score 0.5405351417336977
+
+datapack_describe: status active, memory_count 2, learnings_count 2
+REST GET /api/v1/memories?datapack_id=... -> 200, total 2,
+  rows carry agent_id vision + conversation_id provenance.

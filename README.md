@@ -50,6 +50,29 @@ when provisioning is fixed is a store swap, not a rewrite. `demo.py`
 shows the same agent logic against an in-memory mock with the identical
 interface.
 
+## Update 25 Dec 2026 — cloud datapack verified
+
+Meko Cloud provisioning recovered overnight: the cloud datapack
+`contextcon-shared-brain` (id `c667ca6b-738d-4100-9151-4dd3b10d5856`,
+owner Fahriz Jaelani) was created via REST on 25 Dec 2026 00:27 WIB,
+and verified end-to-end the same morning over the cloud MCP endpoint
+(`https://mcp.mekodata.ai/mcp`):
+
+- `memory_add` ×2 — Vision's `[Vision/lesson]` DRAM-LED lesson and
+  `[Vision/decision]` zero-budget rule, both `event: ADD`.
+- `memory_search` as Friday: "DRAM LED RAM sticks motherboard boot
+  failure" → Vision's lesson, **score 0.668**.
+- `memory_search` as Ultron: "zero-budget paid entry approval spending
+  rule" → Vision's decision, **score 0.541**.
+- `datapack_describe`: status `active`, `memory_count: 2`; REST
+  `GET /memories` confirms both rows with author/conversation
+  provenance.
+
+Full transcript: `docs/cloud-verification.txt`. The local-Meko demo
+below remains the reproducible offline path; the cloud datapack is the
+same store model, now live — exactly the store swap this design
+promised.
+
 ## Run it
 
 Requirements: Python 3.9+, and Meko installed
